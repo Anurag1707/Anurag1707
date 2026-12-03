@@ -23,10 +23,9 @@
 
 ## 🔥 Featured Projects
 
-🚀 **Zomato Clone**
+🚀 **Zomato Clone*
 
-* Dynamic user cart
-* Clean UI & respone things
+🚀 **Amazon Clone*
 
 
 ## 📊 GitHub Stats
